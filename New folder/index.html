@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ethical Hacking | Home</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    background:#0D0D0D;
+    color:white;
+    font-family:'Inter',sans-serif;
+}
+
+/* NAVBAR */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    border-bottom:1px solid #00FF88;
+}
+.logo{
+    font-family:'Orbitron',sans-serif;
+    font-size:24px;
+    color:#00FF88;
+}
+.navbar a{
+    color:#B3B3B3;
+    margin:0 15px;
+    text-decoration:none;
+    transition:0.3s;
+}
+.navbar a:hover{
+    color:#00FF88;
+}
+
+/* HERO SECTION */
+.hero{
+    text-align:center;
+    padding:130px 20px;
+}
+.hero h1{
+    font-family:'Orbitron',sans-serif;
+    font-size:48px;
+    color:#00FF88;
+    margin-bottom:20px;
+}
+.typing-text{
+    color:#00E5FF;
+    font-size:20px;
+    min-height:28px;
+}
+
+/* BUTTONS */
+.buttons{
+    margin-top:40px;
+}
+.btn{
+    display:inline-block;
+    padding:12px 28px;
+    margin:10px;
+    text-decoration:none;
+    border:2px solid #00FF88;
+    border-radius:4px;
+    transition:0.3s;
+}
+.btn.primary{
+    background:#00FF88;
+    color:#0D0D0D;
+}
+.btn.secondary{
+    color:#00FF88;
+    background:transparent;
+}
+.btn:hover{
+    box-shadow:0 0 12px #00FF88;
+}
+
+/* FOOTER */
+.footer{
+    border-top:1px solid #00FF88;
+    text-align:center;
+    padding:18px;
+    margin-top:120px;
+    color:#B3B3B3;
+    font-size:14px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .navbar{
+        flex-direction:column;
+        gap:10px;
+        text-align:center;
+    }
+    .hero h1{
+        font-size:34px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="navbar">
+    <div class="logo">CyberSec</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="hacking.html">What is Hacking?</a>
+        <a href="types.html">Types of Hackers</a>
+        <a href="attacks.html">Cyber Attacks</a>
+        <a href="tools.html">Tools</a>
+        <a href="career.html">Career</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Introduction to Ethical Hacking</h1>
+    <p class="typing-text"></p>
+
+    <div class="buttons">
+        <a href="hacking.html" class="btn primary">Start Learning</a>
+        <a href="career.html" class="btn secondary">Career Path</a>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    © CyberSec • Educational Purpose Only
+</footer>
+
+<script>
+// Typing Effect
+const text = "Understanding Cyber Security & Digital Defense";
+let index = 0;
+function typeEffect(){
+    if(index < text.length){
+        document.querySelector(".typing-text").innerHTML = text.substring(0,index+1);
+        index++;
+        setTimeout(typeEffect,50);
+    }
+}
+typeEffect();
+</script>
+
+</body>
+</html>

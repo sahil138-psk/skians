@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Types of Hackers</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    background:#0D0D0D;
+    color:white;
+    font-family:'Inter',sans-serif;
+}
+
+/* NAVBAR */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    border-bottom:1px solid #00FF88;
+}
+.navbar .logo{
+    font-family:'Orbitron',sans-serif;
+    font-size:24px;
+    color:#00FF88;
+}
+.navbar a{
+    margin:0 15px;
+    color:#B3B3B3;
+    text-decoration:none;
+    transition:0.3s;
+}
+.navbar a:hover{
+    color:#00FF88;
+}
+
+/* CONTENT */
+.container{
+    max-width:1000px;
+    margin:auto;
+    padding:60px 20px;
+}
+.container h1{
+    font-family:'Orbitron',sans-serif;
+    color:#00FF88;
+    font-size:32px;
+    margin-bottom:30px;
+    text-align:center;
+}
+
+/* CARDS */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(270px,1fr));
+    gap:24px;
+    margin-top:30px;
+}
+.card{
+    background:#1A1A1A;
+    border:1px solid #00FF88;
+    padding:20px;
+    border-radius:6px;
+    transition:0.3s;
+}
+.card:hover{
+    box-shadow:0 0 14px #00FF88;
+}
+.card h3{
+    font-family:'Orbitron',sans-serif;
+    font-size:20px;
+    margin-bottom:12px;
+    color:#00E5FF;
+}
+.card p{
+    font-size:15px;
+    color:#E0E0E0;
+    line-height:1.5;
+}
+
+/* FOOTER */
+.footer{
+    text-align:center;
+    padding:18px;
+    border-top:1px solid #00FF88;
+    margin-top:60px;
+    color:#B3B3B3;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">CyberSec</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="hacking.html">What is Hacking?</a>
+        <a href="types.html">Types of Hackers</a>
+        <a href="attacks.html">Cyber Attacks</a>
+        <a href="tools.html">Tools</a>
+        <a href="career.html">Career</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h1>Types of Hackers</h1>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>White Hat Hackers</h3>
+            <p>Also known as ethical hackers. They are authorized to test and secure systems by identifying vulnerabilities before malicious hackers exploit them.</p>
+        </div>
+
+        <div class="card">
+            <h3>Black Hat Hackers</h3>
+            <p>Malicious hackers who exploit systems illegally for personal gain, theft, destruction, or damage. They are responsible for most cybercrimes.</p>
+        </div>
+
+        <div class="card">
+            <h3>Grey Hat Hackers</h3>
+            <p>These hackers fall between white and black hats. They may break into systems without permission but usually without harmful intent, often disclosing weaknesses.</p>
+        </div>
+
+        <div class="card">
+            <h3>Red Team</h3>
+            <p>Offensive security experts who simulate real-world cyber attacks to test how well defenses hold up against a breach.</p>
+        </div>
+
+        <div class="card">
+            <h3>Blue Team</h3>
+            <p>Defensive security professionals responsible for detecting, preventing, and responding to cyber threats in real-time.</p>
+        </div>
+
+        <div class="card">
+            <h3>Bug Bounty Hunters</h3>
+            <p>Individuals who legally search for vulnerabilities in systems and report them to companies in exchange for monetary rewards.</p>
+        </div>
+
+    </div>
+</div>
+
+<footer class="footer">
+    © CyberSec • Educational Purpose Only
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ethical Hacking Tools</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    background:#0D0D0D;
+    color:white;
+    font-family:'Inter',sans-serif;
+}
+
+/* NAVBAR */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    border-bottom:1px solid #00FF88;
+}
+.navbar .logo{
+    font-family:'Orbitron',sans-serif;
+    font-size:24px;
+    color:#00FF88;
+}
+.navbar a{
+    margin:0 15px;
+    color:#B3B3B3;
+    text-decoration:none;
+    transition:0.3s;
+}
+.navbar a:hover{
+    color:#00FF88;
+}
+
+/* CONTENT */
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:60px 20px;
+}
+.container h1{
+    font-family:'Orbitron',sans-serif;
+    color:#00FF88;
+    font-size:32px;
+    margin-bottom:30px;
+    text-align:center;
+}
+
+/* CARDS */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:24px;
+    margin-top:30px;
+}
+.card{
+    background:#1A1A1A;
+    border:1px solid #00FF88;
+    padding:20px;
+    border-radius:6px;
+    transition:0.3s;
+}
+.card:hover{
+    box-shadow:0 0 14px #00FF88;
+}
+.card h3{
+    font-family:'Orbitron',sans-serif;
+    font-size:20px;
+    margin-bottom:12px;
+    color:#00E5FF;
+}
+.card p{
+    font-size:15px;
+    color:#E0E0E0;
+    line-height:1.5;
+}
+
+/* FOOTER */
+.footer{
+    text-align:center;
+    padding:18px;
+    border-top:1px solid #00FF88;
+    margin-top:60px;
+    color:#B3B3B3;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">CyberSec</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="hacking.html">What is Hacking?</a>
+        <a href="types.html">Types of Hackers</a>
+        <a href="attacks.html">Cyber Attacks</a>
+        <a href="tools.html">Tools</a>
+        <a href="career.html">Career</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h1>Popular Tools Used in Ethical Hacking</h1>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Nmap</h3>
+            <p>A powerful network scanning tool used to discover hosts, services and open ports. Often used for footprinting and reconnaissance.</p>
+        </div>
+
+        <div class="card">
+            <h3>Wireshark</h3>
+            <p>A network protocol analyzer that captures and inspects packets in real-time to diagnose network traffic and detect anomalies.</p>
+        </div>
+
+        <div class="card">
+            <h3>Metasploit Framework</h3>
+            <p>An exploitation framework that assists in developing, testing, and executing exploits against vulnerable systems.</p>
+        </div>
+
+        <div class="card">
+            <h3>Burp Suite</h3>
+            <p>A widely-used tool for web application security testing, including scanning, intercepting requests, and running attack modules.</p>
+        </div>
+
+        <div class="card">
+            <h3>Hydra</h3>
+            <p>A fast and flexible password cracking tool used for brute-force attacks against login services such as SSH, FTP, Telnet, and more.</p>
+        </div>
+
+        <div class="card">
+            <h3>John the Ripper</h3>
+            <p>A password cracking tool specializing in offline dictionary attacks and brute force against hashed passwords.</p>
+        </div>
+
+    </div>
+</div>
+
+<footer class="footer">
+    © CyberSec • Educational Purpose Only
+</footer>
+
+</body>
+</html>
